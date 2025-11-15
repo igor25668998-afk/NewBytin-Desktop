@@ -1,0 +1,410 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\NewBytin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|e:\\newbytin\\newbytin\\telachatcomclienteall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\telachatcomclienteall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\telachat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\telachat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\telachat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\telachat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\teladenotifica\u00E7\u00F5es.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\teladenotifica\u00E7\u00F5es.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\teladelogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\teladelogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\telaadminicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\telaadminicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\telachatclienteeadm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\telachatclienteeadm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\telachatcomclienteall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\telachatcomclienteall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\telaadminicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\telaadminicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\teladeperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\teladeperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\teladegerenciarperfis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\teladegerenciarperfis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\teladegerenciarperfis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\teladegerenciarperfis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\teladechamados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\teladechamados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\teladechamados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\teladechamados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\teladelogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\teladelogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\telachatclienteeadm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\telachatclienteeadm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\teladeperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\teladeperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\telaconclusaochamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\telaconclusaochamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\popupdeletarchamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\popupdeletarchamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\telaconclusaochamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\telaconclusaochamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\popupdeletarchamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\popupdeletarchamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\teladenotifica\u00E7\u00F5es.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\teladenotifica\u00E7\u00F5es.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\teladecadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\teladecadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|E:\\NewBytin\\newbytin\\teladecadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}|NewBytin\\NewBytin.csproj|solutionrelative:newbytin\\teladecadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TelaDeLogin.cs",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaDeLogin.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaDeLogin.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaDeLogin.cs",
+              "RelativeToolTip": "NewBytin\\TelaDeLogin.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAswKwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T12:02:09.804Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TelaChat.cs [Design]",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaChat.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaChat.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaChat.cs [Design]",
+              "RelativeToolTip": "NewBytin\\TelaChat.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T11:10:01.456Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TelaChatComclienteAll.cs",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaChatComclienteAll.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaChatComclienteAll.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaChatComclienteAll.cs",
+              "RelativeToolTip": "NewBytin\\TelaChatComclienteAll.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAAALsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T13:23:46.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TelaChatClienteeADM.cs [Design]",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaChatClienteeADM.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaChatClienteeADM.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaChatClienteeADM.cs [Design]",
+              "RelativeToolTip": "NewBytin\\TelaChatClienteeADM.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T13:13:38.9Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TelaDePerfil.cs",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaDePerfil.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaDePerfil.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaDePerfil.cs",
+              "RelativeToolTip": "NewBytin\\TelaDePerfil.cs",
+              "ViewState": "AgIAAAYBAAAAAAAAAAA9wB0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T09:32:35.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TelaDeLogin.cs [Design]",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaDeLogin.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaDeLogin.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaDeLogin.cs [Design]",
+              "RelativeToolTip": "NewBytin\\TelaDeLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T09:15:46.916Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TelaDeNotifica\u00E7\u00F5es.cs [Design]",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaDeNotifica\u00E7\u00F5es.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaDeNotifica\u00E7\u00F5es.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaDeNotifica\u00E7\u00F5es.cs [Design]",
+              "RelativeToolTip": "NewBytin\\TelaDeNotifica\u00E7\u00F5es.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T10:30:19.316Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TelaAdmInicial.cs [Design]",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaAdmInicial.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaAdmInicial.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaAdmInicial.cs [Design]",
+              "RelativeToolTip": "NewBytin\\TelaAdmInicial.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:13:47.504Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TelaChat.cs",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaChat.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaChat.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaChat.cs",
+              "RelativeToolTip": "NewBytin\\TelaChat.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAAANEDAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:24:55.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TelaAdmInicial.cs",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaAdmInicial.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaAdmInicial.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaAdmInicial.cs",
+              "RelativeToolTip": "NewBytin\\TelaAdmInicial.cs",
+              "ViewState": "AgIAAPkCAAAAAAAAAAAgwOsCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:45:03.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TelaChatComclienteAll.cs [Design]",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaChatComclienteAll.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaChatComclienteAll.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaChatComclienteAll.cs [Design]",
+              "RelativeToolTip": "NewBytin\\TelaChatComclienteAll.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T13:21:18.549Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TelaDeGerenciarPerfis.cs",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaDeGerenciarPerfis.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaDeGerenciarPerfis.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaDeGerenciarPerfis.cs",
+              "RelativeToolTip": "NewBytin\\TelaDeGerenciarPerfis.cs",
+              "ViewState": "AgIAABABAAAAAAAAAAAAAEQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T13:58:35.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TelaDeGerenciarPerfis.cs [Design]",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaDeGerenciarPerfis.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaDeGerenciarPerfis.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaDeGerenciarPerfis.cs [Design]",
+              "RelativeToolTip": "NewBytin\\TelaDeGerenciarPerfis.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T13:53:18.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TelaDeChamados.cs [Design]",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaDeChamados.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaDeChamados.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaDeChamados.cs [Design]",
+              "RelativeToolTip": "NewBytin\\TelaDeChamados.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:21:41.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TelaDeChamados.cs",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaDeChamados.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaDeChamados.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaDeChamados.cs",
+              "RelativeToolTip": "NewBytin\\TelaDeChamados.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:44:21.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TelaChatClienteeADM.cs",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaChatClienteeADM.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaChatClienteeADM.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaChatClienteeADM.cs",
+              "RelativeToolTip": "NewBytin\\TelaChatClienteeADM.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAywCwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T13:16:22.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TelaDePerfil.cs [Design]",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaDePerfil.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaDePerfil.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaDePerfil.cs [Design]",
+              "RelativeToolTip": "NewBytin\\TelaDePerfil.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T10:58:34.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TelaConclusaoChamado.cs [Design]",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaConclusaoChamado.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaConclusaoChamado.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaConclusaoChamado.cs [Design]",
+              "RelativeToolTip": "NewBytin\\TelaConclusaoChamado.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:31:18.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PopUpDeletarChamado.cs [Design]",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\PopUpDeletarChamado.cs",
+              "RelativeDocumentMoniker": "NewBytin\\PopUpDeletarChamado.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\PopUpDeletarChamado.cs [Design]",
+              "RelativeToolTip": "NewBytin\\PopUpDeletarChamado.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T13:44:11.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TelaConclusaoChamado.cs",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaConclusaoChamado.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaConclusaoChamado.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaConclusaoChamado.cs",
+              "RelativeToolTip": "NewBytin\\TelaConclusaoChamado.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAUwC4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:42:01.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PopUpDeletarChamado.cs",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\PopUpDeletarChamado.cs",
+              "RelativeDocumentMoniker": "NewBytin\\PopUpDeletarChamado.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\PopUpDeletarChamado.cs",
+              "RelativeToolTip": "NewBytin\\PopUpDeletarChamado.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAiwDQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T13:44:12.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TelaDeNotifica\u00E7\u00F5es.cs",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaDeNotifica\u00E7\u00F5es.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaDeNotifica\u00E7\u00F5es.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaDeNotifica\u00E7\u00F5es.cs",
+              "RelativeToolTip": "NewBytin\\TelaDeNotifica\u00E7\u00F5es.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAmwLIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T10:30:20.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TelaDeCadastro.cs",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaDeCadastro.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaDeCadastro.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaDeCadastro.cs",
+              "RelativeToolTip": "NewBytin\\TelaDeCadastro.cs",
+              "ViewState": "AgIAACQBAAAAAAAAAAAAAO8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T15:09:21.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TelaDeCadastro.cs [Design]",
+              "DocumentMoniker": "E:\\NewBytin\\NewBytin\\TelaDeCadastro.cs",
+              "RelativeDocumentMoniker": "NewBytin\\TelaDeCadastro.cs",
+              "ToolTip": "E:\\NewBytin\\NewBytin\\TelaDeCadastro.cs [Design]",
+              "RelativeToolTip": "NewBytin\\TelaDeCadastro.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T18:20:45.45Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

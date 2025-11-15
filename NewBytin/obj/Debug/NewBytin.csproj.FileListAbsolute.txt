@@ -1,0 +1,74 @@
+C:\Users\4886224\source\repos\NewBytin\NewBytin\bin\Debug\NewBytin.exe.config
+C:\Users\4886224\source\repos\NewBytin\NewBytin\bin\Debug\NewBytin.exe
+C:\Users\4886224\source\repos\NewBytin\NewBytin\bin\Debug\NewBytin.pdb
+C:\Users\4886224\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.csproj.AssemblyReference.cache
+C:\Users\4886224\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.TelaChat.resources
+C:\Users\4886224\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.TelaDeCadastro.resources
+C:\Users\4886224\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.TelaDeLogin.resources
+C:\Users\4886224\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.Properties.Resources.resources
+C:\Users\4886224\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.csproj.GenerateResource.cache
+C:\Users\4886224\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.csproj.CoreCompileInputs.cache
+C:\Users\4886224\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.exe
+C:\Users\4886224\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.pdb
+C:\Users\4886224\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.exe.config
+C:\Users\igor2\source\repos\NewBytin\NewBytin\bin\Debug\NewBytin.exe.config
+C:\Users\igor2\source\repos\NewBytin\NewBytin\bin\Debug\NewBytin.exe
+C:\Users\igor2\source\repos\NewBytin\NewBytin\bin\Debug\NewBytin.pdb
+C:\Users\igor2\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.csproj.AssemblyReference.cache
+C:\Users\igor2\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.TelaChat.resources
+C:\Users\igor2\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.TelaDeCadastro.resources
+C:\Users\igor2\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.TelaDeLogin.resources
+C:\Users\igor2\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.Properties.Resources.resources
+C:\Users\igor2\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.csproj.GenerateResource.cache
+C:\Users\igor2\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.csproj.CoreCompileInputs.cache
+C:\Users\igor2\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.exe
+C:\Users\igor2\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.pdb
+C:\Users\igor2\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.exe.config
+C:\Users\IGOR OLIVEIRA\source\repos\NewBytin\NewBytin\bin\Debug\NewBytin.exe.config
+C:\Users\IGOR OLIVEIRA\source\repos\NewBytin\NewBytin\bin\Debug\NewBytin.exe
+C:\Users\IGOR OLIVEIRA\source\repos\NewBytin\NewBytin\bin\Debug\NewBytin.pdb
+C:\Users\IGOR OLIVEIRA\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.csproj.AssemblyReference.cache
+C:\Users\IGOR OLIVEIRA\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.exe.config
+C:\Users\IGOR OLIVEIRA\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.TelaChat.resources
+C:\Users\IGOR OLIVEIRA\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.TelaDeCadastro.resources
+C:\Users\IGOR OLIVEIRA\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.TelaDeLogin.resources
+C:\Users\IGOR OLIVEIRA\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.Properties.Resources.resources
+C:\Users\IGOR OLIVEIRA\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.csproj.GenerateResource.cache
+C:\Users\IGOR OLIVEIRA\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.csproj.CoreCompileInputs.cache
+C:\Users\IGOR OLIVEIRA\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.exe
+C:\Users\IGOR OLIVEIRA\source\repos\NewBytin\NewBytin\obj\Debug\NewBytin.pdb
+D:\NewBytin\NewBytin\bin\Debug\NewBytin.exe.config
+D:\NewBytin\NewBytin\bin\Debug\NewBytin.exe
+D:\NewBytin\NewBytin\bin\Debug\NewBytin.pdb
+D:\NewBytin\NewBytin\obj\Debug\NewBytin.csproj.AssemblyReference.cache
+D:\NewBytin\NewBytin\obj\Debug\NewBytin.exe.config
+D:\NewBytin\NewBytin\obj\Debug\NewBytin.TelaChat.resources
+D:\NewBytin\NewBytin\obj\Debug\NewBytin.TelaDeCadastro.resources
+D:\NewBytin\NewBytin\obj\Debug\NewBytin.TelaDeLogin.resources
+D:\NewBytin\NewBytin\obj\Debug\NewBytin.Properties.Resources.resources
+D:\NewBytin\NewBytin\obj\Debug\NewBytin.csproj.GenerateResource.cache
+D:\NewBytin\NewBytin\obj\Debug\NewBytin.csproj.CoreCompileInputs.cache
+D:\NewBytin\NewBytin\obj\Debug\NewBytin.exe
+D:\NewBytin\NewBytin\obj\Debug\NewBytin.pdb
+E:\NewBytin\NewBytin\bin\Debug\NewBytin.exe
+E:\NewBytin\NewBytin\bin\Debug\NewBytin.exe.config
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.csproj.AssemblyReference.cache
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.exe.config
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.PopUpDeletarChamado.resources
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.TelaChat.resources
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.TelaDeCadastro.resources
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.TelaDeChamados.resources
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.TelaDeLogin.resources
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.Properties.Resources.resources
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.TelaDeNotificações.resources
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.TelaDePerfil.resources
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.csproj.GenerateResource.cache
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.csproj.CoreCompileInputs.cache
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.exe
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.pdb
+E:\NewBytin\NewBytin\bin\Debug\NewBytin.pdb
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.TelaAdmInicial.resources
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.TelaConclusaoChamado.resources
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.TelaDeGerenciarPerfis.resources
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.TelaChatClienteeADM.resources
+E:\NewBytin\NewBytin\obj\Debug\NewBytin.TelaChatComclienteAll.resources

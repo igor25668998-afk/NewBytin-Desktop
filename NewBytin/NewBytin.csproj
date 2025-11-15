@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{90262A1C-E8EC-4877-9E1D-153DFF5E52E2}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>NewBytin</RootNamespace>
+    <AssemblyName>NewBytin</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="LoginDBDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LoginDBDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="LoginDBDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LoginDBDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PopUpDeletarChamado.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PopUpDeletarChamado.Designer.cs">
+      <DependentUpon>PopUpDeletarChamado.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TelaAdmInicial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TelaAdmInicial.Designer.cs">
+      <DependentUpon>TelaAdmInicial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TelaChat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TelaChat.Designer.cs">
+      <DependentUpon>TelaChat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TelaChatClienteeADM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TelaChatClienteeADM.Designer.cs">
+      <DependentUpon>TelaChatClienteeADM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TelaChatComclienteAll.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TelaChatComclienteAll.Designer.cs">
+      <DependentUpon>TelaChatComclienteAll.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TelaConclusaoChamado.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TelaConclusaoChamado.Designer.cs">
+      <DependentUpon>TelaConclusaoChamado.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TelaDeCadastro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TelaDeCadastro.Designer.cs">
+      <DependentUpon>TelaDeCadastro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TelaDeChamados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TelaDeChamados.Designer.cs">
+      <DependentUpon>TelaDeChamados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TelaDeGerenciarPerfis.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TelaDeGerenciarPerfis.Designer.cs">
+      <DependentUpon>TelaDeGerenciarPerfis.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TelaDeLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TelaDeLogin.Designer.cs">
+      <DependentUpon>TelaDeLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="TelaDeNotificações.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TelaDeNotificações.Designer.cs">
+      <DependentUpon>TelaDeNotificações.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TelaDePerfil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TelaDePerfil.Designer.cs">
+      <DependentUpon>TelaDePerfil.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="PopUpDeletarChamado.resx">
+      <DependentUpon>PopUpDeletarChamado.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TelaAdmInicial.resx">
+      <DependentUpon>TelaAdmInicial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TelaChat.resx">
+      <DependentUpon>TelaChat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TelaChatClienteeADM.resx">
+      <DependentUpon>TelaChatClienteeADM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TelaChatComclienteAll.resx">
+      <DependentUpon>TelaChatComclienteAll.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TelaConclusaoChamado.resx">
+      <DependentUpon>TelaConclusaoChamado.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TelaDeCadastro.resx">
+      <DependentUpon>TelaDeCadastro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TelaDeChamados.resx">
+      <DependentUpon>TelaDeChamados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TelaDeGerenciarPerfis.resx">
+      <DependentUpon>TelaDeGerenciarPerfis.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TelaDeLogin.resx">
+      <DependentUpon>TelaDeLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="TelaDeNotificações.resx">
+      <DependentUpon>TelaDeNotificações.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TelaDePerfil.resx">
+      <DependentUpon>TelaDePerfil.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="LoginDBDataSet.xsc">
+      <DependentUpon>LoginDBDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="LoginDBDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>LoginDBDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="LoginDBDataSet.xss">
+      <DependentUpon>LoginDBDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="LoginDBDataSet1.xsc">
+      <DependentUpon>LoginDBDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="LoginDBDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>LoginDBDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="LoginDBDataSet1.xss">
+      <DependentUpon>LoginDBDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

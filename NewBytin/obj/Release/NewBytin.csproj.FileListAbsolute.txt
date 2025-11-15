@@ -1,0 +1,7 @@
+C:\Users\4886224\source\repos\NewBytin\NewBytin\obj\Release\NewBytin.csproj.AssemblyReference.cache
+C:\Users\4886224\source\repos\NewBytin\NewBytin\obj\Release\NewBytin.TelaChat.resources
+C:\Users\4886224\source\repos\NewBytin\NewBytin\obj\Release\NewBytin.TelaDeCadastro.resources
+C:\Users\4886224\source\repos\NewBytin\NewBytin\obj\Release\NewBytin.TelaDeLogin.resources
+C:\Users\4886224\source\repos\NewBytin\NewBytin\obj\Release\NewBytin.Properties.Resources.resources
+C:\Users\4886224\source\repos\NewBytin\NewBytin\obj\Release\NewBytin.csproj.GenerateResource.cache
+C:\Users\4886224\source\repos\NewBytin\NewBytin\obj\Release\NewBytin.csproj.CoreCompileInputs.cache
